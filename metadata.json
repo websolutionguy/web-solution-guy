@@ -1,0 +1,7 @@
+{
+  "name": "WebSolutionGuy Portfolio",
+  "description": "A premium, high-performance portfolio for a world-class full-stack developer.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

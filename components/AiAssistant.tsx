@@ -1,6 +1,6 @@
 
 import React, { useState, useRef, useEffect } from 'react';
-import { chatWithGemini } from '../services/geminiService';
+import { chatWithMY } from '../services/MYService';
 import { ChatMessage } from '../types';
 
 const AiAssistant: React.FC = () => {
@@ -26,7 +26,7 @@ const AiAssistant: React.FC = () => {
     setMessages(prev => [...prev, { role: 'user', content: userMsg }]);
     setIsLoading(true);
 
-    const response = await chatWithGemini(userMsg);
+    const response = await chatWithMY(userMsg);
     setMessages(prev => [...prev, { role: 'assistant', content: response }]);
     setIsLoading(false);
   };
@@ -43,7 +43,7 @@ const AiAssistant: React.FC = () => {
               </div>
               <div>
                 <h4 className="text-white font-bold leading-none">WSG Assistant</h4>
-                <span className="text-[10px] text-indigo-100 uppercase font-bold tracking-widest">Powered by Gemini</span>
+                <span className="text-[10px] text-indigo-100 uppercase font-bold tracking-widest">Powered by MY</span>
               </div>
             </div>
             <button onClick={() => setIsOpen(false)} className="text-white/70 hover:text-white">

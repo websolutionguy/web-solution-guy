@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
@@ -7,6 +7,8 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import AiAssistant from "./components/AiAssistant";
 import ProjectModal from "./components/ProjectModal";
+
+import "./App.css";
 
 const App: React.FC = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -100,10 +102,11 @@ const App: React.FC = () => {
             <span className="text-white font-bold">WebSolutionGuy</span>
           </div>
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} WebSolutionGuy. All rights reserved.
+           
           </p>
           <div className="flex items-center gap-6">
-            <a
+             © {new Date().getFullYear()} WebSolutionGuy. All rights reserved.
+            {/* <a
               href="#"
               className="text-xs font-bold text-slate-400 hover:text-white transition-colors uppercase tracking-widest"
             >
@@ -114,7 +117,7 @@ const App: React.FC = () => {
               className="text-xs font-bold text-slate-400 hover:text-white transition-colors uppercase tracking-widest"
             >
               Privacy
-            </a>
+            </a> */}
           </div>
         </div>
       </footer>

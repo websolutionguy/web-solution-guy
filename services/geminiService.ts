@@ -19,10 +19,10 @@ If someone asks for a quote, tell them to use the contact form at the bottom of 
 Keep responses concise (under 100 words).
 `;
 
-export const chatWithGemini = async (message: string) => {
+export const chatWithMY = async (message: string) => {
   try {
     const response = await ai.models.generateContent({
-      model: "gemini-3-flash-preview",
+      model: "MY-3-flash-preview",
       contents: message,
       config: {
         systemInstruction,
@@ -33,7 +33,7 @@ export const chatWithGemini = async (message: string) => {
 
     return response.text || "I'm sorry, I couldn't process that. Please try again.";
   } catch (error) {
-    console.error("Gemini Error:", error);
+    console.error("MY Error:", error);
     return "The AI is currently resting. Feel free to contact me directly!";
   }
 };

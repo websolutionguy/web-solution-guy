@@ -18,8 +18,8 @@ const Contact: React.FC = () => {
 
     try {
       const result = await emailjs.sendForm(
-        "service_tg00z1f",
-        "template_qcj1a2m",
+        "service_0zhsx8z",
+        "template_q3xjddh",
         form,
         "2TsSUp404gaCVXFTp"
       );
@@ -94,7 +94,7 @@ const Contact: React.FC = () => {
             </div>
 
             <div className="mt-12 flex gap-4">
-              {["linkedin", "github", "twitter", "figma"].map((social) => (
+              {["linkedin", "github", "facebook", "youtube"].map((social) => (
                 <a
                   key={social}
                   href="#"
